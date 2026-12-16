@@ -123,7 +123,7 @@ python tools/audit_site.py --self-test
 python tools/audit_site.py
 ```
 
-The local offline parser self-test passed on 16 December 2026. The new script has **not** been executed against the public host from this restricted workspace; earlier live checks and public Lighthouse reports are separate evidence. A future audit can fail if website URLs or redirects change.
+The local offline parser self-test passed on 16 December 2026. The [GitHub Actions workflow](.github/workflows/seo-audit.yml) is configured for read-only public-site checks on relevant pushes or manual dispatch, with a JSON artifact retained for 30 days. [Audit runs](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions) can be inspected when execution is available; creation of this workflow does not itself establish a passing run. The new script has **not** been executed against the public host from this restricted workspace; earlier live checks and public Lighthouse reports are separate evidence. A future audit can fail if website URLs or redirects change.
 
 ## 6. Next checkpoints
 
