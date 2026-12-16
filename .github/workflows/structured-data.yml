@@ -1,0 +1,35 @@
+name: Structured data smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/audit_structured_data.py
+      - tools/audit_site.py
+      - .github/workflows/structured-data.yml
+permissions:
+  contents: read
+jobs:
+  jsonld:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Offline fixtures
+        run: python3 tools/audit_structured_data.py --self-test
+      - name: Check live sitemap JSON-LD
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p audit-results
+          python3 tools/audit_structured_data.py | tee audit-results/structured-data.json
+      - name: Retain output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: structured-data-results
+          path: audit-results/
+          if-no-files-found: warn
+          retention-days: 30
