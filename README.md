@@ -26,6 +26,29 @@ The website appeared in Google but had low rankings and organic clicks. Legacy W
 
 **92% estimated SEO readiness** is an illustrative project-completion judgment from the implementation review, not a Google metric, ranking guarantee, domain authority score or measured business result. The remaining work is external-link acquisition, recrawl/validation and measured rankings. Real-user Core Web Vitals were unavailable because of insufficient field data.
 
+## SEO readiness scorecard — 16 December 2026
+
+**Overall: 92% estimated implementation readiness · 8% estimated remaining.** The percentages below are qualitative judgments rather than Google measurements or a validated weighted scoring model.
+
+| SEO category | Estimated completion |
+|---|---:|
+| Technical SEO | 98% |
+| On-page SEO | 98% |
+| Content optimization | 98% |
+| Website performance | 99% |
+| Mobile optimization | 98% |
+| Structured data | 98% |
+| AEO optimization | 95% |
+| GEO optimization | 95% |
+| Google indexing and validation | 90% |
+| Off-page SEO and backlinks | 65% |
+| Ranking measurement | 78% |
+| GitHub documentation and evidence | 100% |
+
+[Read the complete assessment with evidence and acceptance checks](docs/seo-readiness-assessment.md).
+
+**Remaining work:** confirm recrawl, monitor matched-period search performance, verify acquired editorial links, and publish updated evidence. Google ranking improvements are not yet measured.
+
 ## 1. Diagnose → prioritize → implement → validate → monitor
 
 ```mermaid
