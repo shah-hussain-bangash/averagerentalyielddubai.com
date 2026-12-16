@@ -4,7 +4,7 @@
 **Live website:** [https://averagerentalyielddubai.com/](https://averagerentalyielddubai.com/)  
 **Project status:** Version 13 published · 92% estimated SEO implementation readiness · outcome monitoring pending
 
-**Actual evidence:** [Live website screenshot](evidence/screenshots/live-area-guide.png) · [Homepage PageSpeed screenshot](evidence/screenshots/homepage-pagespeed-mobile.png) · [Area guide PageSpeed screenshot](evidence/screenshots/area-guide-pagespeed-mobile.png) · [SEO readiness report](docs/seo-readiness-assessment.md)
+**Actual evidence:** [Live website screenshot](evidence/screenshots/live-area-guide.png) · [Homepage PageSpeed screenshot](evidence/screenshots/homepage-pagespeed-mobile.png) · [Area guide PageSpeed screenshot](evidence/screenshots/area-guide-pagespeed-mobile.png) · [Search Console evidence](evidence/gsc-baseline-2026-12-16.md) · [SEO readiness report](docs/seo-readiness-assessment.md)
 
 [Portfolio index](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Live website](https://averagerentalyielddubai.com/) · [Evidence register](evidence/README.md) · [Implementation log](docs/implementation-log.md)
 
@@ -112,7 +112,7 @@ Google Search Console web search, 15 September–14 December 2026:
 | External links reported | 0 |
 | Internal links reported | 13 |
 
-These are sanitized transcriptions from the authorized Search Console session, not screenshots or public reproducible report links. They precede the final release; **no subsequent ranking increase is claimed**. The 33 exclusions in the historical December 11 indexing report mostly concerned obsolete WordPress URLs, feeds, administrative endpoints, and search placeholders, not 33 current content pages. Google approved the indexing request for the updated canonical area guide on December 16; this is not proof that the new content is already recrawled.
+These are aggregate figures from the authorized Search Console session. [Three actual, report-only cropped screenshots and observation details](evidence/gsc-baseline-2026-12-16.md) support the sitemap, aggregate performance and historical indexing snapshots; they do not expose the private report links. They precede the final release; **no subsequent ranking increase is claimed**. The 33 exclusions in the historical December 11 indexing report mostly concerned obsolete WordPress URLs, feeds, administrative endpoints, and search placeholders, not 33 current content pages. Google approved the indexing request for the updated canonical area guide on December 16; this is not proof that the new content is already recrawled.
 
 ## 5. Verify yourself
 
@@ -135,4 +135,4 @@ The local offline parser self-test passed on 16 December 2026. The new script ha
 
 Technical SEO · Search Console diagnostics · URL migration and 301s · canonicalization · structured data · web performance engineering · responsive images · data-driven content and source attribution · AEO and GEO · editorial outreach · reproducible QA · evidence governance.
 
-Public portfolio evidence only. No account emails, credentials, client records, private GSC screenshots, or proprietary website source are included.
+Public portfolio evidence only. No account emails, credentials, client records, uncropped private GSC screenshots, or proprietary website source are included.
