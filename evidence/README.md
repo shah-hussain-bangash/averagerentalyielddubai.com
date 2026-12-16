@@ -10,9 +10,10 @@ Evidence captured or reviewed on 16 December 2026. Original timestamps are Dubai
 | E04 | [Metric dataset](metrics.csv) | Dated transcription of observed/reported results | Source column; pre/post release |
 | E05 | [Performance visualization](performance-comparison.svg) | Derived visualization of measured lab scores, not a browser screenshot | E04 and E02 |
 | E06 | [Implementation log](../docs/implementation-log.md) | Sanitized project work log | Public page, prior release verification, GSC observations |
-| E07 | [Public smoke-test script](../tools/audit_site.py) | Reproducible code | Offline parser self-test passed; live script run not claimed |
+| E07 | [Public smoke-test script](../tools/audit_site.py) | Reproducible code | Offline parser and live GitHub Actions audit passed (E11) |
 | E08 | [Sitemap success](screenshots/gsc-sitemap-2026-12-16.png) | Actual Search Console report crop | Dec 15 submission/read; Success; 8 discovered pages |
 | E09 | [Search performance baseline](screenshots/gsc-performance-2026-12-16.png) | Actual Search Console report crop | Web, Sep 15–Dec 14; 4 clicks, 3,253 impressions, CTR 0.1%, position 56.7 |
 | E10 | [Historical page indexing summary](screenshots/gsc-indexing-2026-12-16.png) | Actual Search Console report crop | Report last updated Dec 11: 11 indexed, 33 not indexed (all known URLs) |
+| E11 | [Live SEO audit output](ci/2026-12-16-audit-run-1.json) | Actual JSON from passing GitHub Actions run | [Run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013); 8 canonical pages and 4 article redirects passed |
 
 On Dec 16, report-only crops E08–E10 were captured from the authorized Search Console property and visually reviewed to exclude account identifiers and other properties. Raw private dashboard screenshots are not published. Raw private account data and editorial email identities/messages are excluded. Public PageSpeed links may expire, and the visual screenshots record point-in-time results. Field Core Web Vitals had no data.
