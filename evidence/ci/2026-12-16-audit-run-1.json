@@ -1,0 +1,118 @@
+{
+  "sitemap_count": 8,
+  "robots_status": 200,
+  "pages": [
+    {
+      "url": "https://averagerentalyielddubai.com/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/"
+      ],
+      "noindex": false,
+      "title": "Average Rental Yield Dubai 2026 | By Property Type",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/about-us/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/about-us/"
+      ],
+      "noindex": false,
+      "title": "About Zenith Group | Average Rental Yield Dubai",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/"
+      ],
+      "noindex": false,
+      "title": "Dubai Rental Yield Guides | Areas, Costs & ROI",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/how-to-calculate-rental-yield-dubai/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/how-to-calculate-rental-yield-dubai/"
+      ],
+      "noindex": false,
+      "title": "Dubai Net Rental Yield 2026: Costs & Vacancy Explained",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/"
+      ],
+      "noindex": false,
+      "title": "Dubai Rental Yield by Area 2026 | Gross & Net Comparisons",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/dubai-landlord-costs/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/dubai-landlord-costs/"
+      ],
+      "noindex": false,
+      "title": "Dubai Landlord Costs: A Net Rental Income Budget Guide",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/ready-vs-off-plan-rental-income-dubai/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/ready-vs-off-plan-rental-income-dubai/"
+      ],
+      "noindex": false,
+      "title": "Ready vs Off-Plan Rental Income in Dubai: Timing Guide",
+      "passed": true
+    },
+    {
+      "url": "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/",
+      "status": 200,
+      "canonical": [
+        "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/"
+      ],
+      "noindex": false,
+      "title": "Rental Yield vs ROI in Dubai: Cash Flow Explained",
+      "passed": true
+    }
+  ],
+  "redirects": [
+    {
+      "source": "https://averagerentalyielddubai.com/average-rental-yield-dubai-roi-guide/",
+      "status": 301,
+      "destination": "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/",
+      "final_status": 200,
+      "passed": true
+    },
+    {
+      "source": "https://averagerentalyielddubai.com/best-average-rental-yield-areas-in-uae/",
+      "status": 301,
+      "destination": "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/#dubai-vs-uae-rental-yields",
+      "final_status": 200,
+      "passed": true
+    },
+    {
+      "source": "https://averagerentalyielddubai.com/highest-rental-yield-areas-in-dubai/",
+      "status": 301,
+      "destination": "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/#highest-rental-yield-areas-in-dubai",
+      "final_status": 200,
+      "passed": true
+    },
+    {
+      "source": "https://averagerentalyielddubai.com/dubai-sports-city-average-rental-yield/",
+      "status": 301,
+      "destination": "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/#dubai-sports-city",
+      "final_status": 200,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "four explicitly recorded article redirects; two historical sitemap redirects are not in this script"
+}
