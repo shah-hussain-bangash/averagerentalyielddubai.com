@@ -1,6 +1,6 @@
-# SEO-001 | Average Rental Yield Dubai
+# SEO-002 | Average Rental Yield Dubai
 
-**Website name:** Average Rental Yield Dubai  
+**Website name:** Average Rental Yield Dubai (averagerentalyielddubai.com)  
 **Live website:** [https://averagerentalyielddubai.com/](https://averagerentalyielddubai.com/)  
 **Project status:** Version 13 published · 92% estimated SEO implementation readiness · outcome monitoring pending
 
@@ -12,11 +12,11 @@
 
 ![Measured performance comparison](evidence/performance-comparison.svg)
 
-## Recruiter review pack
+The portfolio sequence was revised on 16 December 2026: this is now **SEO-002**. Existing evidence artifacts may retain their original SEO-001 filenames or labels to preserve historical provenance.\n\n## Recruiter review pack
 
 - [Executive case study PDF](docs/SEO-001-Executive-Case-Study.pdf) — 4 pages, measured before/after, actual screenshots and scope.
 - [84-second captioned evidence walkthrough](evidence/SEO-001-Evidence-Walkthrough.mp4) — six visual chapters using real screenshots; no voice narration.
-- [Structured data verification](evidence/structured-data-2026-12-16.md) — all eight pages passed JSON-LD syntax and type inventory, [GitHub Actions run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030).
+- [Structured data verification](evidence/structured-data-2026-12-16.md) — all eight pages passed JSON-LD syntax and type inventory, [GitHub Actions run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030).
 - [Organic search and backlink monitoring plan](evidence/outcome-monitoring.md) — actual outcome evidence still pending.
 
 ## Live automated verification — actual proof images
@@ -25,15 +25,15 @@ Both public GitHub Actions runs completed successfully on 16 December 2026. The 
 
 ### Technical SEO smoke test
 
-[![Actual GitHub Actions public SEO audit success](evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013)
+[![Actual GitHub Actions public SEO audit success](evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013)
 
-[Open verified run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) · [Actual JSON result](evidence/ci/2026-12-16-audit-run-1.json) — eight canonical pages and four specified article redirects passed.
+[Open verified run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) · [Actual JSON result](evidence/ci/2026-12-16-audit-run-1.json) — eight canonical pages and four specified article redirects passed.
 
 ### Structured data syntax and type inventory
 
-[![Actual GitHub Actions structured data success](evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030)
+[![Actual GitHub Actions structured data success](evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030)
 
-[Open verified run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) · [Actual JSON result](evidence/ci/2026-12-16-structured-data-run-1.json) — eight pages, no JSON syntax errors. Not a rich-result eligibility test.
+[Open verified run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030) · [Actual JSON result](evidence/ci/2026-12-16-structured-data-run-1.json) — eight pages, no JSON syntax errors. Not a rich-result eligibility test.
 
 ## Executive summary
 
@@ -146,7 +146,7 @@ python tools/audit_site.py --self-test
 python tools/audit_site.py
 ```
 
-The local offline parser self-test passed on 16 December 2026. The [GitHub Actions workflow](.github/workflows/seo-audit.yml) is configured for read-only public-site checks on relevant pushes or manual dispatch, with a JSON artifact retained for 30 days. **[GitHub Actions run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) passed on 16 December 2026**: all 8 canonical pages, robots/sitemap checks and 4 specified article redirects passed. [Actual JSON captured from the run log](evidence/ci/2026-12-16-audit-run-1.json) is retained here; the original run also contains an artifact. The public-host run was executed successfully on GitHub's runner, not from the restricted local workspace. Prior release checks of two historical sitemap redirects remain separate evidence. A future audit can fail if website URLs or redirects change.
+The local offline parser self-test passed on 16 December 2026. The [GitHub Actions workflow](.github/workflows/seo-audit.yml) is configured for read-only public-site checks on relevant pushes or manual dispatch, with a JSON artifact retained for 30 days. **[GitHub Actions run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) passed on 16 December 2026**: all 8 canonical pages, robots/sitemap checks and 4 specified article redirects passed. [Actual JSON captured from the run log](evidence/ci/2026-12-16-audit-run-1.json) is retained here; the original run also contains an artifact. The public-host run was executed successfully on GitHub's runner, not from the restricted local workspace. Prior release checks of two historical sitemap redirects remain separate evidence. A future audit can fail if website URLs or redirects change.
 
 ## 6. Next checkpoints
 
