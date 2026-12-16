@@ -1,5 +1,11 @@
 # SEO-001 | Average Rental Yield Dubai
 
+**Website name:** Average Rental Yield Dubai  
+**Live website:** [https://averagerentalyielddubai.com/](https://averagerentalyielddubai.com/)  
+**Project status:** Version 13 published · 92% estimated SEO implementation readiness · outcome monitoring pending
+
+**Actual evidence:** [Live website screenshot](evidence/screenshots/live-area-guide.png) · [Homepage PageSpeed screenshot](evidence/screenshots/homepage-pagespeed-mobile.png) · [Area guide PageSpeed screenshot](evidence/screenshots/area-guide-pagespeed-mobile.png) · [SEO readiness report](docs/seo-readiness-assessment.md)
+
 [Portfolio index](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Live website](https://averagerentalyielddubai.com/) · [Evidence register](evidence/README.md) · [Implementation log](docs/implementation-log.md)
 
 > An end-to-end SEO engineering case study for an existing Dubai property education website. Assessment snapshot: **16 December 2026** (Dubai time). Version 13 published and verified; Google recrawl requested. AI-assisted implementation, verification and documentation.
