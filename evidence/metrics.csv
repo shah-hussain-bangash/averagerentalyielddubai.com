@@ -1,0 +1,27 @@
+date,version,scope,metric,value,unit,source,interpretation
+2026-12-16,11,homepage_mobile,performance,89,score,Lighthouse observed,lab
+2026-12-16,11,homepage_mobile,LCP,3.7,s,Lighthouse observed,lab
+2026-12-16,11,homepage_mobile,TBT,50,ms,Lighthouse observed,lab
+2026-12-16,11,homepage_desktop,performance,99,score,Lighthouse observed,lab
+2026-12-16,11,homepage_desktop,LCP,0.8,s,Lighthouse observed,lab
+2026-12-16,12,homepage_mobile,performance,99,score,Lighthouse observed,lab
+2026-12-16,12,homepage_mobile,LCP,2.0,s,Lighthouse observed,lab
+2026-12-16,12,homepage_mobile,TBT,0,ms,Lighthouse observed,lab
+2026-12-16,12,homepage_desktop,performance,100,score,Lighthouse observed,lab
+2026-12-16,12,homepage_desktop,LCP,0.4,s,Lighthouse observed,lab
+2026-12-16,13,homepage_mobile,performance,99,score,public PageSpeed report,lab
+2026-12-16,13,homepage_desktop,performance,100,score,public PageSpeed report,lab
+2026-12-16,13,area_guide_mobile,performance,100,score,public PageSpeed report,lab
+2026-12-16,13,area_guide_mobile,LCP,1.4,s,public PageSpeed report,lab
+2026-12-16,13,area_guide_desktop,performance,100,score,public PageSpeed report,lab
+2026-12-16,13,area_guide_desktop,LCP,0.5,s,public PageSpeed report,lab
+2026-12-16,13,homepage,SEO,100,score,public PageSpeed report,basic automated checks
+2026-12-16,13,area_guide,SEO,100,score,public PageSpeed report,basic automated checks
+2026-12-14,pre13,web_3months,impressions,3253,count,GSC transcription,historical period
+2026-12-14,pre13,web_3months,clicks,4,count,GSC transcription,historical period
+2026-12-14,pre13,web_3months,CTR,0.1,percent,GSC transcription,historical period
+2026-12-14,pre13,web_3months,position,56.7,rank,GSC transcription,historical period
+2026-12-14,pre13,AI_28days,impressions,4,count,GSC transcription,historical period
+2026-12-16,13,external_links,reported_links,0,count,GSC transcription,baseline not result
+2026-12-16,13,outreach,emails_sent,12,count,sanitized outreach log,not acquired backlinks
+2026-12-16,13,project,readiness,92,percent,subjective project assessment,not Google score
