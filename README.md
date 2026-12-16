@@ -19,6 +19,22 @@
 - [Structured data verification](evidence/structured-data-2026-12-16.md) — all eight pages passed JSON-LD syntax and type inventory, [GitHub Actions run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030).
 - [Organic search and backlink monitoring plan](evidence/outcome-monitoring.md) — actual outcome evidence still pending.
 
+## Live automated verification — actual proof images
+
+Both public GitHub Actions runs completed successfully on 16 December 2026. The runner displayed a non-blocking Node.js action-version deprecation warning; the checks and artifacts were successful.
+
+### Technical SEO smoke test
+
+[![Actual GitHub Actions public SEO audit success](evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013)
+
+[Open verified run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) · [Actual JSON result](evidence/ci/2026-12-16-audit-run-1.json) — eight canonical pages and four specified article redirects passed.
+
+### Structured data syntax and type inventory
+
+[![Actual GitHub Actions structured data success](evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030)
+
+[Open verified run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) · [Actual JSON result](evidence/ci/2026-12-16-structured-data-run-1.json) — eight pages, no JSON syntax errors. Not a rich-result eligibility test.
+
 ## Executive summary
 
 The website appeared in Google but had low rankings and organic clicks. Legacy WordPress URLs remained in historical reports after migration to a hosted Site. The work focused on preserving equity through permanent redirects, resolving crawl and canonical issues, improving evidence-based content, reducing image and script overhead, and establishing a defensible monitoring baseline.

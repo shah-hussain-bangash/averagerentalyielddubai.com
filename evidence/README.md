@@ -19,5 +19,9 @@ Evidence captured or reviewed on 16 December 2026. Original timestamps are Dubai
 | E13 | [Executive case study](../docs/SEO-001-Executive-Case-Study.pdf) | Derived report using authentic screenshots/verified results | Four pages; measured versus unmeasured outcomes separated |
 | E14 | [Evidence walkthrough](SEO-001-Evidence-Walkthrough.mp4) | Captioned montage of authentic evidence | 84 seconds, six chapters, no narration; source E01–E11 |
 | E15 | [Outcome monitoring plan](outcome-monitoring.md) | Follow-up schedule, not actual outcome evidence | No ranking uplift or backlinks claimed |
+| E16 | [SEO audit run screenshot](screenshots/github-actions-seo-audit-run-1.jpg) | Actual public GitHub Actions run summary screenshot | [Passing audit #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) |
+| E17 | [Structured data run screenshot](screenshots/github-actions-structured-data-run-1.jpg) | Actual public GitHub Actions run summary screenshot | [Passing JSON-LD check #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) |
+
+Both screenshots preserve the displayed non-blocking Node.js runtime deprecation warning. No failed test or missing result was concealed.
 
 On Dec 16, report-only crops E08–E10 were captured from the authorized Search Console property and visually reviewed to exclude account identifiers and other properties. Raw private dashboard screenshots are not published. Raw private account data and editorial email identities/messages are excluded. Public PageSpeed links may expire, and the visual screenshots record point-in-time results. Field Core Web Vitals had no data.
