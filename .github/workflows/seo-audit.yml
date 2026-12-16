@@ -1,0 +1,37 @@
+name: Public SEO smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit_site.py'
+      - '.github/workflows/seo-audit.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Offline parser checks
+        run: python3 tools/audit_site.py --self-test
+      - name: Read-only public site check
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p audit-results
+          python3 tools/audit_site.py | tee audit-results/seo-audit.json
+      - name: Preserve results even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-audit-results
+          path: audit-results/
+          if-no-files-found: warn
+          retention-days: 30
