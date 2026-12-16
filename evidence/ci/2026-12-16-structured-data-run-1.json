@@ -1,0 +1,138 @@
+{
+  "scope": "Raw HTML JSON-LD syntax and type inventory; not Google rich results eligibility",
+  "pages": [
+    {
+      "blocks": 1,
+      "types": [
+        "Answer",
+        "BreadcrumbList",
+        "CreativeWork",
+        "FAQPage",
+        "ListItem",
+        "Place",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "AboutPage",
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/about-us/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ItemList",
+        "ListItem"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "CreativeWork",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Place",
+        "WebPage"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/how-to-calculate-rental-yield-dubai/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "CreativeWork",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Place",
+        "WebPage"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/dubai-rental-yield-by-area/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "CreativeWork",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Place",
+        "WebPage"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/dubai-landlord-costs/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "CreativeWork",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Place",
+        "WebPage"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/ready-vs-off-plan-rental-income-dubai/",
+      "http_status": 200
+    },
+    {
+      "blocks": 1,
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "CreativeWork",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Place",
+        "WebPage"
+      ],
+      "json_errors": [],
+      "passed": true,
+      "url": "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/",
+      "http_status": 200
+    }
+  ],
+  "passed": true
+}

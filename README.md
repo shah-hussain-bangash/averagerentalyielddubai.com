@@ -12,6 +12,13 @@
 
 ![Measured performance comparison](evidence/performance-comparison.svg)
 
+## Recruiter review pack
+
+- [Executive case study PDF](docs/SEO-001-Executive-Case-Study.pdf) — 4 pages, measured before/after, actual screenshots and scope.
+- [84-second captioned evidence walkthrough](evidence/SEO-001-Evidence-Walkthrough.mp4) — six visual chapters using real screenshots; no voice narration.
+- [Structured data verification](evidence/structured-data-2026-12-16.md) — all eight pages passed JSON-LD syntax and type inventory, [GitHub Actions run #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030).
+- [Organic search and backlink monitoring plan](evidence/outcome-monitoring.md) — actual outcome evidence still pending.
+
 ## Executive summary
 
 The website appeared in Google but had low rankings and organic clicks. Legacy WordPress URLs remained in historical reports after migration to a hosted Site. The work focused on preserving equity through permanent redirects, resolving crawl and canonical issues, improving evidence-based content, reducing image and script overhead, and establishing a defensible monitoring baseline.
