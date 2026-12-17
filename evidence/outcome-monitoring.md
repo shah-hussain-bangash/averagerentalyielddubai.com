@@ -1,7 +1,9 @@
-# SEO outcome monitoring — SEO-001
+# SEO outcome monitoring — SEO-002
 
 **Scope:** https://averagerentalyielddubai.com/ · V13 released 16 December 2026.  
 **Status:** 92% estimated implementation readiness; outcomes remain open.
+
+The project was renumbered on 16 December 2026. Original artifact filenames and labels preserve their historical identifiers.
 
 ## Recorded starting point
 
@@ -22,3 +24,18 @@
 | Refresh portfolio | Following validation | Document actual values, including decreases or zero changes; no invented metrics | Pending |
 
 No before/after keyword increase is claimed. No backlink acquisition is claimed. No guaranteed first-page position, traffic, revenue or salary outcome. Technical checks are separate from business outcomes.
+
+## Matched 30-day results worksheet
+
+Use the same Search Console property, search type, country and device filters for both windows. Export the historical 90-day baseline separately. Wait for the entire pilot window to appear in Search Console, then retain dated, sanitized proof of both exports.
+
+| Measure | Baseline, 15 Nov to 14 Dec 2026 | Follow-up, 17 Dec 2026 to 15 Jan 2027 | Change |
+|---|---|---|---|
+| Organic clicks | Pending 30-day export | Window pending | — |
+| Organic impressions | Pending 30-day export | Window pending | — |
+| CTR | Pending 30-day export | Window pending | — |
+| Average position | Pending 30-day export | Window pending | — |
+| Canonical indexing and priority pages | Pending comparable capture | Window pending | — |
+| Confirmed live editorial backlinks | Pending comparable capture | Window pending | — |
+
+Record query and page breakdowns, seasonality or other releases that could affect results, and any decreases or no change. Report lead outcomes only if a verified, approved measurement exists.
