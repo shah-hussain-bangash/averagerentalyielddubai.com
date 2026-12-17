@@ -39,3 +39,18 @@ Use the same Search Console property, search type, country and device filters fo
 | Confirmed live editorial backlinks | Pending comparable capture | Window pending | — |
 
 Record query and page breakdowns, seasonality or other releases that could affect results, and any decreases or no change. Report lead outcomes only if a verified, approved measurement exists.
+
+## Reproduce the comparison
+
+In Search Console, select **Performance → Search results** and the same property, search type, country and device filters for both windows. Use **Daily** chart granularity and export each window to CSV. Keep the two exports privately and retain separate copies of the chart headline totals and filter settings. Use finalized data for the full follow-up window. See [Google's export guidance](https://support.google.com/webmasters/answer/12919797?hl=en) and [Performance report guidance](https://support.google.com/webmasters/answer/7576553/performance-report-search).
+
+Run the [comparison tool](../tools/compare_gsc_windows.py) from this repository. Replace the filter description with the filters actually used for both exports.
+
+```sh
+python3 tools/compare_gsc_windows.py /path/to/baseline/Chart.csv /path/to/follow-up/Chart.csv \
+  --filters "Property: averagerentalyielddubai.com; Search: Web; Country: All; Device: All"
+```
+
+The tool checks that each export contains all 30 dates exactly once. It reports clicks, impressions, CTR and a daily impression-weighted position estimate. Use the Search Console headline for the primary position figure because exported daily positions may be rounded. Cross-check the aggregate results against the headlines. Query and page trends, indexing changes and editorial backlinks remain separate evidence.
+
+**Preparation status, 17 December 2026.** Local synthetic checks passed for aggregation and rejection of duplicate or incomplete date rows. The existing evidence records the wider historical baseline, and the exact 30-day baseline export still needs to be captured from an authorized Search Console session. The follow-up can be assessed after data through 15 January 2027 is finalized. Publish approved aggregates only.
