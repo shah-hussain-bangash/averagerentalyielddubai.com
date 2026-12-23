@@ -12,8 +12,11 @@
 
 ![Measured performance comparison](evidence/performance-comparison.svg)
 
-The portfolio sequence was revised on 16 December 2026: this is now **SEO-002**. Existing evidence artifacts may retain their original SEO-001 filenames or labels to preserve historical provenance.\n\n## Recruiter review pack
+The portfolio sequence was revised on 16 December 2026: this is now **SEO-002**. Existing evidence artifacts may retain their original SEO-001 filenames or labels to preserve historical provenance.
 
+## Recruiter review pack
+
+- [Technical SEO case study (Markdown)](docs/SEO-002-Technical-SEO-Case-Study.md) — implementation, before-and-after evidence, and the matched outcome measurement plan.
 - [Executive case study PDF](docs/SEO-001-Executive-Case-Study.pdf) — 4 pages, measured before/after, actual screenshots and scope.
 - [84-second captioned evidence walkthrough](evidence/SEO-001-Evidence-Walkthrough.mp4) — six visual chapters using real screenshots; no voice narration.
 - [Structured data verification](evidence/structured-data-2026-12-16.md) — all eight pages passed JSON-LD syntax and type inventory, [GitHub Actions run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030).
