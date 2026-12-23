@@ -126,3 +126,39 @@ See [detailed implementation log](docs/implementation-log.md) and [metric datase
 ## 4. Search performance and authority baseline
 
 Google Search Console web search, 15 September–14 December 2026:
+
+| Metric | Baseline |
+|---|---:|
+| Impressions | 3,253 |
+| Clicks | 4 |
+| CTR | 0.1% |
+| Average position | 56.7 |
+| Dubai rental yield by area | 91 impressions / position 24.2 |
+| 28-day Google generative AI features report | 4 impressions / 0 clicks |
+| External links reported | 0 |
+| Internal links reported | 13 |
+
+These are aggregate figures from the authorized Search Console session. [Three actual, report-only cropped screenshots and observation details](evidence/gsc-baseline-2026-12-16.md) support the sitemap, aggregate performance and historical indexing snapshots; they do not expose the private report links. They precede the final release; **no subsequent ranking increase is claimed**. The 33 exclusions in the historical December 11 indexing report mostly concerned obsolete WordPress URLs, feeds, administrative endpoints, and search placeholders, not 33 current content pages. Google approved the indexing request for the updated canonical area guide on December 16; this is not proof that the new content is already recrawled.
+
+## 5. Verify yourself
+
+The [public audit script](tools/audit_site.py) performs a read-only smoke test of the sitemap, canonical tags, indexability, robots reference and four recorded redirect routes. It does not access private Search Console, check live Google rankings, or replace a full crawler. Two additional historical sitemap redirects were verified in prior release work but are outside the four-route script.
+
+```bash
+python tools/audit_site.py --self-test
+python tools/audit_site.py
+```
+
+The local offline parser self-test passed on 16 December 2026. The [GitHub Actions workflow](.github/workflows/seo-audit.yml) is configured for read-only public-site checks on relevant pushes or manual dispatch, with a JSON artifact retained for 30 days. **[GitHub Actions run #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) passed on 16 December 2026**: all 8 canonical pages, robots/sitemap checks and 4 specified article redirects passed. [Actual JSON captured from the run log](evidence/ci/2026-12-16-audit-run-1.json) is retained here; the original run also contains an artifact. The public-host run was executed successfully on GitHub's runner, not from the restricted local workspace. Prior release checks of two historical sitemap redirects remain separate evidence. A future audit can fail if website URLs or redirects change.
+
+## 6. Next checkpoints
+
+- 23 December: check editorial responses and verify only actually acquired links.
+- 30 December: compare Google impressions, CTR, positions, indexed URLs, redirect validation and generative AI visibility with this baseline.
+- Preserve the working site while waiting for sufficient data; use a new release only for evidence-backed issues.
+
+## Skills demonstrated
+
+Technical SEO · Search Console diagnostics · URL migration and 301s · canonicalization · structured data · web performance engineering · responsive images · data-driven content and source attribution · AEO and GEO · editorial outreach · reproducible QA · evidence governance.
+
+Public portfolio evidence only. No account emails, credentials, client records, uncropped private GSC screenshots, or proprietary website source are included.
